@@ -1,0 +1,17 @@
+*.exe
+*.test
+*.test.exe
+
+bin/
+
+.cache/
+go.sum
+
+*.db
+
+tasks_fallback.json
+
+.idea/
+.vscode/
+
+*.log
